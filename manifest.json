@@ -1,11 +1,10 @@
 {
-  "name": "GuildHider",
-  "description": "Hides specific servers from your guild/server list sidebar.",
+  "name": "Guild Hider",
+  "description": "Hides specific servers on mobile",
   "authors": [
-    { "name": "YourName", "id": "000000000000000000" }
+    {
+      "name": "YourName"
+    }
   ],
-  "main": "index.js",
-  "hash": "auto-generated-by-bundler",
-  "version": "1.0.0",
-  "spec": 3
+  "main": "index.js"
 }
