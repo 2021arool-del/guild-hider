@@ -1,0 +1,11 @@
+{
+  "name": "GuildHider",
+  "description": "Hides specific servers from your guild/server list sidebar.",
+  "authors": [
+    { "name": "YourName", "id": "000000000000000000" }
+  ],
+  "main": "index.js",
+  "hash": "auto-generated-by-bundler",
+  "version": "1.0.0",
+  "spec": 3
+}
